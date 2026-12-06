@@ -1,46 +1,25 @@
-# Astro Starter Kit: Basics
+# my-heretic-site
 
-```sh
-npm create astro@latest -- --template basics
-```
+A static website built with Astro, developed locally in WSL2 on Windows 11.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Requirements
+- Node.js 22 (installed with nvm)
+- npm
 
-## 🚀 Project Structure
+## Setup
+    git clone https://github.com/fre5hwater/my-heretic-site.git
+    cd my-heretic-site
+    npm install
 
-Inside of your Astro project, you'll see the following folders and files:
+## Commands
+- `npm run dev`: start the dev server at http://localhost:4321
+- `npm run build`: build the site into `dist/`
+- `npm run preview`: preview the production build locally
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Project layout
+- `src/`: pages and components
+- `public/`: static assets
+- `astro.config.mjs`: Astro configuration
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## License
+MIT
